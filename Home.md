@@ -37,7 +37,7 @@ AI enabled IT operations detect the abnormal (anomalous) system behaviour before
 
 ## Process Flow
 
-The process flow steps described below:
+![image](https://user-images.githubusercontent.com/111766830/191001717-c9af41dd-8fbe-4b47-a7d8-80236d2cf86e.png)
 
 -   **Step1:** A solution is developed based on the above business challenges.
 -   **Step 2:** **Data Collection**
