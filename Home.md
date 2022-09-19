@@ -1,12 +1,12 @@
 # AI/ML Enabled IT Operations
 
-## Introduction:
+## Introduction
 
 Enterprise systems span across on-premise and cloud without any data logging standards to analyse data patterns related to IT incidents. AI/ML enabled IT Operations addresses this HUGE issue leveraging Machine Learning algorithms to predict hidden behavioural patterns in the vast amount of log file dataset (across all the platforms, e.g., Snowflake, ITSM Logs, Oracle data on-premise, etc.).
 
 AI enabled IT operations detect the abnormal (anomalous) system behaviour before it impacts services.
 
-## Business challenges:
+## Business challenges
 
 **Dynamic IT environment:** The IT environments can automatically scale up or down using technologies like orchestration of containers as per the demand. Manual analysis of such environment is really challenging.
 
@@ -36,7 +36,6 @@ AI enabled IT operations detect the abnormal (anomalous) system behaviour before
 7.  Determine the return on investment against categorized impacted incident.
 
 ## Process Flow
-
 
 The process flow steps described below:
 
@@ -72,13 +71,11 @@ The process flow steps described below:
     -   Insightful actionable dashboards are presented for taking business decisions.
     -   These dashboards are customizable based on client requests.
 
-## Outcomes
-
 **Functional Process flow**
 
 <img width="1195" alt="image" src="https://user-images.githubusercontent.com/111766830/190989827-29004ba7-f84c-4c39-9fc8-d931b196251c.png">
 
-## Benefits:
+## Benefits
 
 -   Reactive to proactive incident management approach
 -   Reduction of post deployment incidents, by identifying the potential problem during initial stages of change request.
