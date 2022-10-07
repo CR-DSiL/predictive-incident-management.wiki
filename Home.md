@@ -1,5 +1,7 @@
 # AI/ML Enabled IT Operations
 
+[<img src="https://user-images.githubusercontent.com/111766830/194469245-7f90db57-a07c-42f8-8355-a4278b459f25.png" width="50%">](https://www.youtube.com/watch?v=uf7u6YT3o68)
+
 ## Introduction
 
 Enterprise systems span across on-premise and cloud without any data logging standards to analyse data patterns related to IT incidents. AI/ML enabled IT Operations addresses this HUGE issue leveraging Machine Learning algorithms to predict hidden behavioural patterns in the vast amount of log file dataset (across all the platforms, e.g., Snowflake, ITSM Logs, Oracle data on-premise, etc.).
