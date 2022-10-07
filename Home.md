@@ -1,6 +1,6 @@
 # AI/ML Enabled IT Operations
 
-[<img src="https://user-images.githubusercontent.com/111766830/194469245-7f90db57-a07c-42f8-8355-a4278b459f25.png" width="50%">](https://www.youtube.com/watch?v=uf7u6YT3o68)
+[<img src="https://user-images.githubusercontent.com/111766830/194469245-7f90db57-a07c-42f8-8355-a4278b459f25.png" width="75%">](https://www.youtube.com/watch?v=uf7u6YT3o68)
 
 ## Introduction
 
