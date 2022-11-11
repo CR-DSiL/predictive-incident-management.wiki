@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Enterprise systems span across on-premise and cloud without any data logging standards to analyse data patterns related to IT incidents. AI/ML enabled IT Operations addresses this HUGE issue leveraging Machine Learning algorithms to predict hidden behavioural patterns in the vast amount of log file dataset (across all the platforms, e.g., Snowflake, ITSM Logs, Oracle data on-premise, etc.).
+Enterprise systems span across on-premise and cloud without any data logging standards to analyse data patterns related to IT incidents. AI/ML enabled IT Operations addresses this HUGE issue leveraging Machine Learning algorithms to predict hidden behavioural patterns in the vast amount of log file dataset (across all the platforms, e.g., Snowflake, ITSM Logs, Oracle data on-premise, etc.)
 
 AI enabled IT operations detect the abnormal (anomalous) system behaviour before it impacts services.
 
@@ -26,10 +26,7 @@ AI enabled IT operations detect the abnormal (anomalous) system behaviour before
 
 1.  Data source (columns) identification and data cleansing (remove data duplication, private data, etc.,).
 2.  Hidden data patterns analysis - identifying respective learning algorithm (Supervised or Unsupervised learning based on limited incident type data availability in the datasets.
-3.  Identify the algorithms for incident type categorization (*i.e., Cloud Maintenance Incident,*
-
-    *Network Incident, Capacity Incident, User Service Request Incident etc.*)
-
+3.  Identify the algorithms for incident type categorization (i.e., Cloud Maintenance Incident, Network Incident, Capacity Incident, User Service Request Incident etc.)
 4.  Figuring out which AI model to use (based on Accuracy, Precision or F1 score, etc.), performance of model is calculated using 5-fold cross validation.
 5.  Further analysis of hidden patterns to narrow down on incident sub-categorization of incidents based into other dimensions like incident time, process impacted, services impacted.
 6.  Based on sub categorization map these incidents against actual business impacts.
@@ -41,11 +38,11 @@ AI enabled IT operations detect the abnormal (anomalous) system behaviour before
 
 -   **Step1:** A solution is developed based on the above business challenges.
 -   **Step 2:** **Data Collection**
-    -   [UCI machine Learning repository](https://archive.ics.uci.edu/ml/datasets/Incident+management+process+enriched+event+log) and various inferential (*real time data*) data sources are used for model building & training.
+    -   [UCI machine Learning repository](https://archive.ics.uci.edu/ml/datasets/Incident+management+process+enriched+event+log) and various inferential (real time data) data sources are used for model building & training.
 -   **Step 3:** **Data Analysis**
     -   Data analysis is done to find helpful information and select the appropriate data fields that can be used for machine learning, model training & predictions. Since all the fields present in the data set cannot be used, hence data cleaning and processing is required.
 -   **Step 4:** **Data Pre-processing**
-    -   Blend of different libraries such as (*regex, Stanford NLP, NLTK, pandas, Scikit-learn, matplotlib, seaborn, joblib*) were used for cleansing and removal of PII (Personal Identifiable Information) data.
+    -   Blend of different libraries such as (regex, Stanford NLP, NLTK, pandas, Scikit-learn, matplotlib, seaborn, joblib) were used for cleansing and removal of PII (Personal Identifiable Information) data.
 -   **Step 5:** **Identify if incident is related to Change request or Environment Change**
     -   To process them separately, reclassification of each ticket is performed to relate them to change requests or environment change.
 -   **Step 6:** **Cluster the incidents to identify the pattern**
